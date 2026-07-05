@@ -1,0 +1,27 @@
+body{
+    background-color:white;
+    color:black;
+    font-family:Arial;
+    text-align:center;
+    padding-top:100px;
+    transition:0.3s;
+}
+
+button{
+    padding:10px 20px;
+    border:none;
+    cursor:pointer;
+    background-color:black;
+    color:white;
+    border-radius:5px;
+}
+
+.dark{
+    background-color:#1e1e1e;
+    color:white;
+}
+
+.dark button{
+    background-color:white;
+    color:black;
+}

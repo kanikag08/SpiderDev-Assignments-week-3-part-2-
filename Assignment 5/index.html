@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kanban Task Board</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+
+        <h1>Kanban Task Board</h1>
+
+        <div class="top-buttons">
+            <button id="themeBtn">🌙 Dark Mode</button>
+            <button id="clearBtn">Clear All</button>
+        </div>
+
+    </header>
+
+    <!-- Task Form -->
+
+    <div class="task-form">
+
+        <input
+            type="text"
+            id="taskInput"
+            maxlength="60"
+            placeholder="Enter Task">
+
+        <span id="charCount">60 Characters Left</span>
+
+        <select id="priority">
+
+            <option value="High">High</option>
+
+            <option value="Medium">Medium</option>
+
+            <option value="Low">Low</option>
+
+        </select>
+
+        <span id="preview" class="badge high">
+            High
+        </span>
+
+        <button id="addTask">
+            Add Task
+        </button>
+
+    </div>
+
+    <!-- Board -->
+
+    <div class="board">
+
+        <!-- TO DO -->
+
+        <div class="column" id="todo">
+
+            <h2>
+                To Do
+                <span class="count" id="todoCount">0</span>
+            </h2>
+
+        </div>
+
+        <!-- IN PROGRESS -->
+
+        <div class="column" id="progress">
+
+            <h2>
+                In Progress
+                <span class="count" id="progressCount">0</span>
+            </h2>
+
+        </div>
+
+        <!-- DONE -->
+
+        <div class="column" id="done">
+
+            <h2>
+                Done
+                <span class="count" id="doneCount">0</span>
+            </h2>
+
+        </div>
+
+    </div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

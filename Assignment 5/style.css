@@ -1,0 +1,243 @@
+/* Reset */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:#f4f4f4;
+    padding:20px;
+    transition:0.3s;
+}
+
+/* Header */
+
+header{
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:30px;
+
+}
+
+.top-buttons button{
+
+    padding:10px 15px;
+    margin-left:10px;
+    cursor:pointer;
+}
+
+/* Task Form */
+
+.task-form{
+
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    margin-bottom:30px;
+
+    display:flex;
+    gap:10px;
+    flex-wrap:wrap;
+    align-items:center;
+
+}
+
+.task-form input{
+
+    flex:1;
+    min-width:220px;
+
+    padding:10px;
+
+}
+
+.task-form select{
+
+    padding:10px;
+
+}
+
+.task-form button{
+
+    padding:10px 20px;
+    cursor:pointer;
+
+}
+
+/* Character Counter */
+
+#charCount{
+
+    font-size:14px;
+    color:gray;
+
+}
+
+/* Board */
+
+.board{
+
+    display:flex;
+    gap:20px;
+
+}
+
+/* Columns */
+
+.column{
+
+    flex:1;
+
+    background:white;
+
+    min-height:500px;
+
+    padding:15px;
+
+    border-radius:10px;
+
+    transition:0.3s;
+
+}
+
+.column h2{
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    margin-bottom:20px;
+
+}
+
+/* Count Badge */
+
+.count{
+
+    background:#007bff;
+
+    color:white;
+
+    padding:5px 10px;
+
+    border-radius:50px;
+
+}
+
+/* Card */
+
+.card{
+
+    background:white;
+
+    border-left:6px solid #007bff;
+
+    padding:15px;
+
+    margin-bottom:15px;
+
+    border-radius:8px;
+
+    box-shadow:0 2px 5px rgba(0,0,0,.2);
+
+    cursor:grab;
+
+}
+
+/* Priority Badge */
+
+.badge{
+
+    display:inline-block;
+
+    margin-top:10px;
+
+    padding:5px 10px;
+
+    border-radius:20px;
+
+    color:white;
+
+    font-size:14px;
+
+}
+
+.high{
+
+    background:red;
+
+}
+
+.medium{
+
+    background:orange;
+
+}
+
+.low{
+
+    background:green;
+
+}
+
+/* Drag Hover */
+
+.column.drag-over{
+
+    background:#d8ecff;
+
+    border:2px dashed blue;
+
+}
+
+/* Dark Theme */
+
+.dark{
+
+    background:#1e1e1e;
+
+    color:white;
+
+}
+
+.dark .task-form,
+.dark .column{
+
+    background:#333;
+
+    color:white;
+
+}
+
+.dark .card{
+
+    background:#444;
+
+    color:white;
+
+}
+
+/* Red Count if >5 */
+
+.count.warning{
+
+    background:red;
+
+}
+
+/* Responsive */
+
+@media(max-width:900px){
+
+.board{
+
+    flex-direction:column;
+
+}
+
+}
